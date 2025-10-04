@@ -17,6 +17,3 @@ HqllrOS orchestrates local/edge nodes with simple deployment, fast replication, 
 - [ ] Cluster bootstrap scripts
 - [ ] Federation policies
 - [ ] Observability pack
-
-## License
-- Source-available preview license; production use under commercial terms.
